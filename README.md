@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Dipanshu Zalke</h1>
-<h3 align="center">Full Stack Developer • MERN Stack • AI/ML Enthusiast • Problem Solver</h3>
+<h3 align="center">Full Stack Developer • AI/ML Enthusiast • Problem Solver</h3>
 
 <p align="center">
   Passionate about building scalable products, solving real-world problems, and continuously learning new technologies.
