@@ -7,7 +7,7 @@
 
   ### Full Stack Developer | Software Engineer | AI & LLM Integration
 
-  Building scalable applications, exploring Generative AI, and turning ideas into real-world solutions.
+  Building scalable applications, exploring AI, and turning ideas into real-world solutions.
 
   <p>
     <a href="https://github.com/dipanshuzalke">
@@ -26,14 +26,11 @@
 
 ---
 
-## 🚀 About Me
+## 🚀 Featured Projects
 
-- 💻 Full Stack Developer passionate about building scalable and user-focused applications.
-- ⚡ Experienced in developing end-to-end applications using the MERN stack and Next.js.
-- 🤖 Exploring Generative AI, LLM integration, Prompt Engineering, and AI-powered applications.
-- ☁️ Interested in Cloud Computing, DevOps, Backend Architecture, and System Design.
-- 🧩 Strengthening problem-solving skills through Data Structures and Algorithms using Java.
-- 🏆 5x Hackathon Winner, passionate about transforming ideas into impactful solutions.
+- **CloudOS** – Docker-based cloud infrastructure management platform.
+- **ResQ Paws** – Full-stack animal rescue platform with real-time features.
+- **We Code India 2.0** – Student roadmap platform powered by Next.js, Supabase, WebSockets and Gemini API.
 
 ---
 
@@ -59,14 +56,6 @@
   <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,supabase,prisma" />
 </p>
 
-### 🤖 Generative AI & LLM Integration
-
-- Large Language Models (LLMs)
-- Gemini API & OpenAI API
-- Prompt Engineering
-- AI-powered Application Development
-- LLM API Integration
-
 ### ☁️ Cloud & DevOps
 <p>
   <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,vercel" />
@@ -76,23 +65,6 @@
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,postman,npm,firebase" />
 </p>
-
----
-
-## 🏆 Achievements
-
-- 🥇 5x Hackathon Winner across frontend and full-stack development competitions.
-- 🏅 2nd Runner-up – CIH 2.0, GH Raisoni.
-- 🏅 Runner-up – GDG KITS Ramtek DevHack 2025.
-- 🚀 Built and deployed multiple real-world full-stack applications.
-
----
-
-## 🚀 Featured Projects
-
-- **CloudOS** – Docker-based cloud infrastructure management platform.
-- **ResQ Paws** – Full-stack animal rescue platform with real-time features.
-- **We Code India 2.0** – Student roadmap platform powered by Next.js, Supabase, WebSockets and Gemini API.
 
 ---
 
@@ -112,9 +84,3 @@
     <img src="https://img.shields.io/badge/Instagram-Follow-purple?style=for-the-badge&logo=instagram" />
   </a>
 </p>
-
-<div align="center">
-
-  ### 💡 "Building today what I imagine for tomorrow."
-
-</div>
