@@ -1,3 +1,9 @@
+<div align="center">
+  <img src="https://whyankush.lunaric.in/imagine-win.jpg" width="100%" alt="Ankush">
+</div>
+<h1 align="center">Hi, I'm Ankush</h1>
+<p>📧 <a href="mailto:ankushsingh.dev@gmail.com">ankushsingh.dev@gmail.com</a></p><br>
+
 <h1 align="center">Hi 👋, I'm Dipanshu Zalke</h1>
 <h3 align="center">Full Stack Developer  • Problem Solver</h3>
 
