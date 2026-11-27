@@ -1,7 +1,7 @@
  <div align="center">
 
   <!-- Replace with your uploaded image URL -->
-  <img src="https://res.cloudinary.com/dnoqu2reu/image/upload/v1795813909/win_sdibkz.jpg" width="100%" alt="Dipanshu Zalke - Developer Banner" />
+  <img src="https://res.cloudinary.com/dnoqu2reu/image/upload/v1795813909/win_sdibkz.jpg" width="100%" height="60%" alt="Dipanshu Zalke - Developer Banner" />
 
   # Hi 👋, I'm Dipanshu Zalke
 
