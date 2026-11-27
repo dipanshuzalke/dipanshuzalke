@@ -10,11 +10,11 @@
   Building scalable applications, exploring AI, and turning ideas into real-world solutions.
 
   <p>
-    <a href="https://github.com/dipanshuzalke">
-      <img src="https://img.shields.io/badge/GitHub-dipanshuzalke-black?style=for-the-badge&logo=github" />
-    </a>
     <a href="https://www.linkedin.com/in/dipanshuzalke/">
       <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+    </a>
+    <a href="[YOUR_LEETCODE_PROFILE_URL](https://leetcode.com/u/dipanshuzalke/)">
+      <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode&logoColor=white" />
     </a>
   </p>
 
